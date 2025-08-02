@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="sr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>IMCrit – Razjašnjenje HFNC Terapije</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css" />
+    <style>
+      body {
+        background: linear-gradient(135deg, #3e4bd0, #7f4bc9);
+        backdrop-filter: blur(10px);
+        color: #fff;
+      }
+
+      main.container,
+      nav.container-fluid,
+      section[aria-label] .container,
+      footer.container {
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 1rem;
+        padding: 2rem;
+        box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+      }
+
+      img {
+        border-radius: 0.75rem;
+      }
+
+      a {
+        color: #cfcfff;
+      }
+
+      h2, h3 {
+        color: #ffffff;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="container-fluid">
+      <ul>
+        <li><strong>IMCrit</strong></li>
+      </ul>
+      <ul>
+        <li><a href="#">Početna</a></li>
+        <li><a href="#">O HFNC</a></li>
+        <li><a href="#" role="button">Pretplati se</a></li>
+      </ul>
+    </nav>
+
+    <main class="container">
+      <div class="grid">
+        <section>
+          <hgroup>
+            <h2>Razjašnjenje o HFNC terapiji</h2>
+            <h3>IMCrit osvetljava čestu zabludu u intenzivnoj nezi</h3>
+          </hgroup>
+          <p>
+            U jedinicama intenzivne nege često dolazi do zabune između standardne nazalne kiseoničke terapije i prave visoko-protočne terapije (HFNC). Ovaj vodič pomaže da se to razjasni.
+          </p>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1588776814546-ec7cdd253f52?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="HFNC aparat u intenzivnoj nezi" />
+            <figcaption>
+              <a href="https://unsplash.com/photos/kfJkpeI6Lgc" target="_blank">Slika: Intenzivna nega i respiratorna podrška</a>
+            </figcaption>
+          </figure>
+
+          <h3>Šta je HFNC?</h3>
+          <p>
+            HFNC (High-Flow Nasal Cannula) je napredni sistem koji obezbeđuje do 60 L/min protoka, sa preciznom FiO₂ koncentracijom (21%–100%), uz grejanje i vlaženje gasa radi boljeg komfora pacijenta.
+          </p>
+
+          <h3>Najčešća zabluda</h3>
+          <p>
+            Protok od 6–7 l/min standardne nazalne kanile NE predstavlja HFNC. Takav protok se i dalje smatra niskim i nije dovoljan za pravi terapijski efekat visoko-protočnog režima.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <section aria-label="Subscribe example">
+      <div class="container">
+        <article>
+          <hgroup>
+            <h2>Ostani informisan</h2>
+            <h3>Pretplati se za najnovije kliničke uvide</h3>
+          </hgroup>
+          <form class="grid">
+            <input type="text" id="firstname" name="firstname" placeholder="Ime" aria-label="Ime" required />
+            <input type="email" id="email" name="email" placeholder="Email adresa" aria-label="Email adresa" required />
+            <button type="submit" onclick="event.preventDefault()">Pretplati se</button>
+          </form>
+        </article>
+      </div>
+    </section>
+
+    <footer class="container">
+      <small><a href="#">Politika privatnosti</a> • <a href="#">Kontakt</a></small>
+    </footer>
+  </body>
+</html>
